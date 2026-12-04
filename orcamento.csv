@@ -1,0 +1,10 @@
+mes;item;tipo;orcado;dia;obs
+2026-12;Salário líquido;entrada;1500;2026-12-05;
+2026-12;Poupança;compromisso;100;2026-12-06;
+2026-12;Fatura que vence 11/12 – sua parte;compromisso;300;2026-12-10;
+2026-12;Assinaturas;categoria;60;;
+2026-12;Alimentação;categoria;250;;
+2026-12;Transporte;categoria;120;;
+2026-12;Mercado;categoria;300;;
+2026-12;Saúde;categoria;50;;
+2026-12;Compras;categoria;100;;

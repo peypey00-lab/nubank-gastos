@@ -1,0 +1,5 @@
+chave;valor;obs
+renda_referencia;1500;renda líquida mensal usada quando o mês ainda não tem renda lançada
+meta_reserva;100;quanto você quer guardar por mês
+reserva_fatura;0;quanto há hoje na caixinha "Reserva p/ fatura"
+reserva_fatura_data;2026-12-01;data do valor acima

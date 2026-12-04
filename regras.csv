@@ -1,0 +1,16 @@
+tipo;texto;dono
+contem;PAGAMENTO RECEBIDO;Interno
+contem;PAGAMENTO DE FATURA;Interno
+contem;APLICAÇÃO RDB;Interno
+contem;RESGATE RDB;Interno
+contem;EMPRESA EXEMPLO LTDA;Renda
+contem;SPOTIFY;Meu
+contem;NETFLIX;Meu
+contem;FULANO DE TAL;Amigo
+contem;CICLANO;?
+contem;IFOOD;Meu
+contem;UBER;Meu
+contem;PADARIA;Meu
+contem;SUPERMERCADO;Meu
+contem;FARMACIA;Meu
+contem;DL*99;Terceiro

@@ -1,0 +1,12 @@
+# Seus dados financeiros nunca entram no repositório
+entrada/*
+!entrada/.gitkeep
+Gastos_Nubank.xlsx
+marcacoes.csv
+painel/
+*.xlsx
+
+# Python
+__pycache__/
+*.pyc
+.venv/
