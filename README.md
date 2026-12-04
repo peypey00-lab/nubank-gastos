@@ -19,7 +19,7 @@ Tudo roda no seu computador. Nenhum dado bancário sai da sua máquina, e você 
 Precisa de Python 3.10 ou mais novo.
 
 ```
-git clone https://github.com/SEU-USUARIO/nubank-gastos.git
+git clone https://github.com/peypey00-lab/nubank-gastos.git
 cd nubank-gastos
 pip install -r requirements.txt
 ```
